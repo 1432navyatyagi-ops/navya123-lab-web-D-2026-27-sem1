@@ -1,0 +1,4 @@
+name = input("enter your name")
+dob= input("enter your date")
+phoneno= input("enter phone number")
+email = input("enter your mail")
