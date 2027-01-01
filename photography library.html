@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Photography Library</title>
+  <style>
+    /* Whole page */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      margin: 0;
+    }
+
+    /* Top heading area */
+    header {
+      background-color: #1d4f7a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Menu links */
+    nav {
+      background-color: #333;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* Sections */
+    section {
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Photo boxes */
+    .photo-box {
+      display: inline-block;
+      background-color: white;
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px;
+      width: 250px;
+    }
+    .photo-box img {
+      width: 250px;
+      height: 170px;
+    }
+    .photo-box:hover {
+      box-shadow: 0 0 10px gray;
+    }
+
+    /* Table */
+    table {
+      margin: auto;
+      border-collapse: collapse;
+      background-color: white;
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 8px 15px;
+    }
+    th {
+      background-color: #1d4f7a;
+      color: white;
+    }
+
+    /* Form */
+    form {
+      background-color: white;
+      width: 300px;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      text-align: left;
+    }
+    input, select {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 6px;
+    }
+    button {
+      background-color: #1d4f7a;
+      color: white;
+      padding: 8px 20px;
+      border: none;
+    }
+
+    /* Bottom area */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Photography Library</h1>
+    <p>A collection of photographs from different photographers</p>
+  </header>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#gallery">Gallery</a>
+    <a href="#details">Photo Details</a>
+    <a href="#categories">Categories</a>
+    <a href="#submit">Submit a Photo</a>
+  </nav>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="photo-box">
+      <img src="/Users/osmos/Desktop/PHOTO\ LIBRARY/EVENING\ HUSS.jpg" alt="EVENING HUSS" width="300" height="200">
+      <h3>EVENING HUSS</h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="/Users/osmos/Desktop/PHOTO\ LIBRARY/SNEAKY\ SUNSHINE\ .jpg " alt="SNEAKY SUNSHINE ">
+      <h3>SNEAKY SUNSHINE </h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="/Users/osmos/Desktop/PHOTO\ LIBRARY/MORNING\ SUN.jpg"alt="MORNING SUN">
+      <h3>MORNING SUN</h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+
+    <div class="photo-box">
+      <img src=/Users/osmos/Downloads/BITSS\ OF\ CLOUDS.jpg  alt="RIDGE IN LOW CLOUDS">
+      <h3>Ridge in low cloud</h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="/Users/osmos/Desktop/PHOTO\ LIBRARY/PINK\ NEON\ SUNSET.jpg "  alt="NEON PINK SUNSET">
+      <h3></h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+
+    <div class="photo-box">
+      <img src="/Users/osmos/Desktop/PHOTO\ LIBRARY/ROAD\ VIEW.jpg "  alt="ROAD VIEW">
+      <h3>ROAD VIEW</h3>
+      <p>Photographer: AUTHOR</p>
+    </div>
+  </section>
+
+  <!-- Table of details -->
+  <section id="details">
+    <h2>Photo Details</h2>
+    <table>
+      <tr>
+        <th>Title</th>
+        <th>Category</th>
+        <th>Lens</th>
+        <th>Aperture</th>
+        <th>ISO</th>
+      </tr>
+      <tr>
+        <td>EVENING HUSS</td>
+        <td>Landscape</td>
+        <td>35mm</td>
+        <td>f/11</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td>SNEAKY SUNSHINE </td>
+        <td>Street</td>
+        <td>50mm</td>
+        <td>f/2</td>
+        <td>800</td>
+      </tr>
+      <tr>
+        <td>MORNING SUN</td>
+        <td>Landscape</td>
+        <td>35mm</td>
+        <td>f/11</td>
+        <td>100</td>
+      </tr>
+      <tr>
+        <td>Ridge in low cloud</td>
+        <td>Landscape</td>
+        <td>24mm</td>
+        <td>f/8</td>
+        <td>100</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Categories list -->
+  <section id="categories">
+    <h2>Categories</h2>
+    <ul style="list-style-position: inside;">
+      <li>Landscape</li>
+      <li>Street</li>
+      <li>Portrait</li>
+    </ul>
+  </section>
+
+  <!-- Form -->
+  <section id="submit">
+    <h2>Submit a Photo</h2>
+    <form>
+      <label>Your Name</label>
+      <input type="text">
+
+      <label>Photo Title</label>
+      <input type="text">
+
+      <label>Category</label>
+      <select>
+        <option>Landscape</option>
+        <option>Street</option>
+        <option>Portrait</option>
+      </select>
+
+      <label>Choose Photo</label>
+      <input type="file">
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Photography Library - B.Tech First Year Project</p>
+  </footer>
+
+</body>
+</html>
